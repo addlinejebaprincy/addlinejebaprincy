@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
   <title id="title">Addline Jeba Princy R A</title>
-  <desc id="description">A midnight cosmic banner with violet and electric blue constellations. Dream. Code. Innovate.</desc>
+  <desc id="description">A midnight cosmic banner with violet and electric blue constellations. Engineering ideas into intelligent, practical software.</desc>
   <defs>
     <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#050711"/>
@@ -42,9 +42,8 @@
     <circle cx="1067" cy="82" r="1.2"/><circle cx="1176" cy="214" r="1.3"/>
     <circle cx="847" cy="286" r="1.3"/><circle cx="1100" cy="225" r="1.1"/>
   </g>
-  <text x="78" y="82" fill="#a99aff" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3">COMPUTER SCIENCE  ·  SOFTWARE  ·  AI</text>
-  <text x="76" y="160" fill="url(#name)" font-family="Arial, Helvetica, sans-serif" font-size="45" font-weight="700" letter-spacing="-1">Addline Jeba Princy R A</text>
-  <text x="80" y="207" fill="#c8c8dc" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="0.3">Computer Science Student  ·  Software Developer  ·  AI Enthusiast</text>
-  <path d="M80 237H570" stroke="url(#horizon)" stroke-width="1"/>
-  <text x="80" y="276" fill="#aeb5d4" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="2">DREAM.  CODE.  INNOVATE.</text>
+  <text x="78" y="82" fill="#a99aff" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2.5">SOFTWARE ENGINEERING  ·  APPLICATION DEVELOPMENT  ·  AI ENGINEERING</text>
+  <text x="76" y="158" fill="url(#name)" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="-1">Hi, I'm Addline Jeba Princy R A</text>
+  <path d="M80 192H650" stroke="url(#horizon)" stroke-width="1"/>
+  <text x="80" y="232" fill="#d0cce2" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="0.2">Engineering ideas into intelligent, practical software.</text>
 </svg>
