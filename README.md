@@ -1,85 +1,67 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,50:11112A,100:20143A&height=240&section=header&text=Hi%2C%20I%27m%20Addline%20Jeba%20Princy%20R%20A&fontSize=34&fontColor=EDE9FE&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Software%20Developer%20%7C%20AI%20Enthusiast%20%E2%80%A2%20Dream.%20Code.%20Innovate.&descSize=15&descAlignY=62" alt="Hi, I'm Addline Jeba Princy R A — Computer Science Student, Software Developer, AI Enthusiast. Dream. Code. Innovate." width="100%" />
+<img src="./assets/cosmic-header.svg" alt="Addline Jeba Princy R A — Computer Science Student, Software Developer, AI Enthusiast. Dream. Code. Innovate." width="100%" />
 
-*Exploring the space between ideas and intelligent software.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-addlinejebaprincy-8B5CF6?style=flat-square&logo=github&logoColor=white)](https://github.com/addlinejebaprincy)
+<p>
+  <a href="https://github.com/addlinejebaprincy">
+    <img src="https://cdn.simpleicons.org/github/EDE9FE" alt="" width="17" height="17" />
+    &nbsp;GitHub profile
+  </a>
+</p>
 
 </div>
 
----
+## About
 
-## About Me
+I’m a Computer Science student interested in backend development, AI/ML, and full-stack development. I enjoy building intelligent solutions and practical software projects, while continually strengthening my software engineering skills.
 
-- 🎓 Computer Science student interested in **backend development**, **AI/ML**, and **full-stack development**.
-- 🛠️ Passionate about building intelligent solutions and practical software projects.
-- 🌱 Continuously learning and improving my software engineering skills.
+## Toolkit
 
-## Tech Stack & Focus
+**Languages**<br />
+<img src="https://cdn.simpleicons.org/python/3776AB" alt="" width="18" height="18" /> Python
 
-**Languages and backend**<br>
-![Python](https://img.shields.io/badge/Python-Used%20in%20current%20projects-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-Current%20project%20stack-009688?style=flat-square&logo=fastapi&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-Backend-6D5AE6?style=flat-square)
+**Backend**<br />
+<img src="https://cdn.simpleicons.org/fastapi/009688" alt="" width="18" height="18" /> FastAPI &nbsp; · &nbsp; REST APIs
 
-**Data and AI**<br>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Current%20project%20stack-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Current%20project%20stack-6366F1?style=flat-square)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Focus-7C3AED?style=flat-square)
-![NLP](https://img.shields.io/badge/NLP-Focus-5B6EE1?style=flat-square)
-![Document Intelligence](https://img.shields.io/badge/Document%20Intelligence-Focus-8B5CF6?style=flat-square)
+**Frontend**<br />
+<img src="https://cdn.simpleicons.org/react/61DAFB" alt="" width="18" height="18" /> React — learning
 
-**Tools and learning**<br>
-![Git](https://img.shields.io/badge/Git-Tool-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-Tool-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-Tool-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![React](https://img.shields.io/badge/React-Learning-61DAFB?style=flat-square&logo=react&logoColor=111827)
-![Docker](https://img.shields.io/badge/Docker-Learning-2496ED?style=flat-square&logo=docker&logoColor=white)
+**Data**<br />
+<img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="" width="18" height="18" /> PostgreSQL &nbsp; · &nbsp; SQL
 
-## Projects
+**AI & document systems**<br />
+Document parsing &nbsp; · &nbsp; OCR &nbsp; · &nbsp; Local LLM integration<br />
+Exploring machine learning, NLP, and AI application development
 
-### Completed
+**Tools**<br />
+<img src="https://cdn.simpleicons.org/git/F05032" alt="" width="18" height="18" /> Git
+&nbsp; · &nbsp; GitHub &nbsp; · &nbsp; VS Code &nbsp; · &nbsp; Docker — learning
 
-- **AI Repository Assistant** — _Add a short description of what it does._<br>
-  `Repository: <add repository URL>`
-- **AI Network Attack Forecasting** — _Add a short description of what it does._<br>
-  `Repository: <add repository URL>`
-- **ATS Resume Analysis** — _Add a short description of what it does._<br>
-  `Repository: <add repository URL>`
+## Selected Projects
 
-### Currently Building
+![Completed project: AI Repository Assistant](./assets/project-ai-repository-assistant.svg)
 
-- **DocFlow AI** — An AI-powered document intelligence platform using FastAPI, PostgreSQL, document parsing, OCR, and local LLM integration.<br>
-  `Repository: <add repository URL>`
+![Completed project: AI Network Attack Forecasting](./assets/project-ai-network-attack-forecasting.svg)
 
-## Currently Learning
+![Completed project: ATS Resume Analysis](./assets/project-ats-resume-analysis.svg)
 
-- Software engineering fundamentals
-- React
-- Docker
-- AI application development
+## Currently Building
 
-## GitHub Statistics
+![Currently building: DocFlow AI](./assets/project-docflow-ai.svg)
 
-<!-- These cards are generated by the external GitHub Readme Stats service. -->
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=addlinejebaprincy&show_icons=true&hide_border=true&bg_color=050816&title_color=A78BFA&text_color=C4C8D4&icon_color=60A5FA" alt="GitHub statistics for addlinejebaprincy" />
-</p>
+An AI-powered document intelligence platform using **FastAPI**, **PostgreSQL**, document parsing, OCR, and local LLM integration.
 
-<sub>Stats are fetched from the external GitHub Readme Stats service and may occasionally be unavailable.</sub>
+## Connect
 
-## Connect With Me
+<a href="https://github.com/addlinejebaprincy">
+  <img src="https://cdn.simpleicons.org/github/EDE9FE" alt="" width="20" height="20" />
+  &nbsp;GitHub
+</a>
 
-- **GitHub:** [github.com/addlinejebaprincy](https://github.com/addlinejebaprincy)
-- **LinkedIn:** [Add your LinkedIn URL](https://www.linkedin.com/in/your-linkedin-username/)
-- **Portfolio:** [Add your portfolio URL](https://your-domain.example)
-- **Email:** [Add your email](mailto:your.email@example.com)
-
----
+<br />
 
 <div align="center">
 
-*✦ Exploring ideas. Building solutions. Creating impact. ✦*
+*Exploring ideas. Building solutions. Creating impact.*
 
 </div>

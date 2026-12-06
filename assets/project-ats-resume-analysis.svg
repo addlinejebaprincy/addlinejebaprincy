@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="112" viewBox="0 0 900 112" role="img" aria-labelledby="title">
+  <title id="title">ATS Resume Analysis — completed project</title>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1020"/>
+      <stop offset="1" stop-color="#17132d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="110" rx="14" fill="url(#card)" stroke="#34304e" stroke-width="1.5"/>
+  <rect x="1" y="18" width="3" height="76" rx="1.5" fill="url(#accent)"/>
+  <circle cx="58" cy="56" r="24" fill="#8b5cf6" fill-opacity="0.12" stroke="#9d84ed" stroke-opacity="0.55"/>
+  <rect x="47" y="39" width="21" height="30" rx="3" fill="none" stroke="#c4b5fd" stroke-width="1.8"/>
+  <path d="M52 48h11M52 54h11M52 60h7" stroke="#8bb4ff" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="100" y="49" fill="#9fa8c6" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2">COMPLETED PROJECT</text>
+  <text x="100" y="80" fill="#f1edff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600">ATS Resume Analysis</text>
+  <path d="M790 36 818 56 790 76" fill="none" stroke="#8794c0" stroke-opacity="0.58" stroke-width="1.5"/>
+</svg>

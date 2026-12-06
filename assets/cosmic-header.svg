@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
+  <title id="title">Addline Jeba Princy R A</title>
+  <desc id="description">A midnight cosmic banner with violet and electric blue constellations. Dream. Code. Innovate.</desc>
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050711"/>
+      <stop offset="0.55" stop-color="#0b1022"/>
+      <stop offset="1" stop-color="#17122f"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f2edff"/>
+      <stop offset="0.62" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#8ab4ff"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0"/>
+      <stop offset="0.48" stop-color="#8b5cf6" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="nebula">
+      <stop offset="0" stop-color="#6d4ccb" stop-opacity="0.27"/>
+      <stop offset="1" stop-color="#6d4ccb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="340" rx="22" fill="url(#space)"/>
+  <ellipse cx="995" cy="142" rx="330" ry="220" fill="url(#nebula)"/>
+  <ellipse cx="1020" cy="168" rx="176" ry="51" fill="none" stroke="#9580e8" stroke-opacity="0.3" stroke-width="1.5" transform="rotate(-24 1020 168)"/>
+  <ellipse cx="1020" cy="168" rx="222" ry="72" fill="none" stroke="#6ea5ff" stroke-opacity="0.19" stroke-width="1" transform="rotate(-24 1020 168)"/>
+  <circle cx="1020" cy="168" r="52" fill="#171c3a" stroke="#b09bff" stroke-opacity="0.65" stroke-width="1.5"/>
+  <circle cx="1020" cy="168" r="44" fill="#7163b8" fill-opacity="0.12"/>
+  <path d="M804 251 858 218 910 236 970 195 1020 168 1084 128 1137 143" fill="none" stroke="#8ca7ff" stroke-opacity="0.4" stroke-width="1"/>
+  <g fill="#e9e4ff">
+    <circle cx="804" cy="251" r="2.4"/><circle cx="858" cy="218" r="1.8"/>
+    <circle cx="910" cy="236" r="2.2"/><circle cx="970" cy="195" r="1.7"/>
+    <circle cx="1084" cy="128" r="2.2"/><circle cx="1137" cy="143" r="1.8"/>
+    <circle cx="760" cy="92" r="1.4"/><circle cx="838" cy="72" r="1.8"/>
+    <circle cx="1160" cy="73" r="1.5"/><circle cx="1110" cy="272" r="1.6"/>
+    <circle cx="742" cy="282" r="1.4"/><circle cx="930" cy="66" r="1.2"/>
+  </g>
+  <g fill="#9dbaff">
+    <circle cx="782" cy="151" r="1.4"/><circle cx="878" cy="105" r="1.2"/>
+    <circle cx="1067" cy="82" r="1.2"/><circle cx="1176" cy="214" r="1.3"/>
+    <circle cx="847" cy="286" r="1.3"/><circle cx="1100" cy="225" r="1.1"/>
+  </g>
+  <text x="78" y="82" fill="#a99aff" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3">COMPUTER SCIENCE  ·  SOFTWARE  ·  AI</text>
+  <text x="76" y="160" fill="url(#name)" font-family="Arial, Helvetica, sans-serif" font-size="45" font-weight="700" letter-spacing="-1">Addline Jeba Princy R A</text>
+  <text x="80" y="207" fill="#c8c8dc" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="0.3">Computer Science Student  ·  Software Developer  ·  AI Enthusiast</text>
+  <path d="M80 237H570" stroke="url(#horizon)" stroke-width="1"/>
+  <text x="80" y="276" fill="#aeb5d4" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="2">DREAM.  CODE.  INNOVATE.</text>
+</svg>
